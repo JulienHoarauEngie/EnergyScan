@@ -1,49 +1,101 @@
 ﻿Date,Country,Main indicators & events,Time,Period,Consensus,T-1
-2026-11-30,JN,Retail Sales MoM,0:50,Oct,1.0%,-0.7%
-2026-11-30,JN,Industrial Production MoM,0:50,Oct P,2.1%,2.0%
-2026-11-30,CH,Manufacturing PMI,2:30,Nov,49.4,49.3
-2026-11-30,CH,Non-manufacturing PMI,2:30,Nov,49.6,49.7
-2026-11-30,JN,Housing Starts YoY,6:00,Oct,-6.7%,-2.7%
-2026-11-30,UK,Mortgage Approvals,10:30,Oct,52.9k,53.4k
-2026-11-30,IT,CPI EU Harmonized YoY,11:00,Nov P,5.7%,5.6%
-2026-11-30,GE,CPI EU Harmonized YoY,14:00,Nov P,2.7%,2.9%
-2026-11-30,US,MNI Chicago PMI,15:45,Nov,     --,55.30
-2026-11-30,US,Dallas Fed Manf. Activity,16:30,Nov,10.2,13.4
-2026-12-01,JN,Jobless Rate,0:30,Oct,2.4%,2.4%
-2026-12-01,JN,Japan PMI Mfg,1:30,Nov F,     --,53.7
-2026-12-01,CH,China PMI Mfg,2:45,Nov,51.7,52.0
-2026-12-01,IT,GDP WDA QoQ,10:00,3Q F,     --,0.0%
-2026-12-01,EC,Eurozone Manuf. PMI,10:00,Nov F,52.9,52.9
-2026-12-01,UK,UK Manufacturing PMI,10:30,Nov F,52.7,52.7
-2026-12-01,EC,CPI Estimate YoY,11:00,Nov P,4.0%,4.0%
-2026-12-01,US,US Manufacturing PMI,15:45,Nov F,     --,54.5
-2026-12-01,US,JOLTS Job Openings,16:00,Oct,7450k,7523k
-2026-12-01,US,ISM Manufacturing,16:00,Nov,55.0,55.5
-2026-12-01,US,Construction Spending MoM,16:00,Oct,0.8%,-1.9%
-2026-12-01,US,Omdia Total Vehicle Sales,     --,Nov,15.70m,15.54m
-2026-12-02,JN,Consumer Confidence Index,6:00,Nov,34.7,35.0
-2026-12-02,EC,Unemployment Rate,11:00,Oct,6.5%,6.5%
-2026-12-02,US,ADP Employment Change,14:15,Nov,80k,86k
-2026-12-02,US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,1109k
-2026-12-03,JN,Japan PMI Composite,1:30,Nov F,     --,51.5
-2026-12-03,JN,Japan PMI Services,1:30,Nov F,     --,50.5
-2026-12-03,CH,China PMI Services,2:45,Nov,50.6,50.8
-2026-12-03,FR,France Composite PMI,9:50,Nov F,     --,46.2
-2026-12-03,GE,Germany Composite PMI,9:55,Nov F,     --,55.0
-2026-12-03,EC,Eurozone Services PMI,10:00,Nov F,51.2,51.2
-2026-12-03,EC,Eurozone Composite PMI,10:00,Nov F,51.7,51.7
-2026-12-03,UK,UK Services PMI,10:30,Nov F,52.0,52.0
-2026-12-03,UK,UK Composite PMI,10:30,Nov F,52.3,52.3
-2026-12-03,EC,PPI YoY,11:00,Oct,     --,11.1%
-2026-12-03,US,Challenger Job Cuts YoY,11:30,Nov,     --,-71.3%
-2026-12-03,US,Initial Jobless Claims,14:30,     --,193k,189k
-2026-12-03,US,US Services PMI,15:45,Nov F,     --,54.7
-2026-12-03,US,US Composite PMI,15:45,Nov F,     --,54.6
-2026-12-03,US,ISM Services Index,16:00,Nov,54.5,54.5
-2026-12-03,US,Cap Goods Orders Nondef Ex Air,16:00,Oct F,     --,1.2%
-2026-12-04,FR,Industrial Production MoM,8:45,Oct,     --,-0.5%
-2026-12-04,EC,Retail Sales MoM,11:00,Oct,0.5%,-0.7%
-2026-12-04,US,Change in Nonfarm Payrolls,14:30,Nov,90k,165k
-2026-12-04,US,Average Hourly Earnings YoY,14:30,Nov,3.0%,3.1%
-2026-12-04,US,U. of Mich. Sentiment,16:00,Dec P,52.5,51.5
-2026-12-04,US,Baker Hughes U.S. Rotary Oil Rigs,19:00,     --,     --,470.0
+2026-12-07,JN,Leading Index CI,6:00,Oct P,117.1,116.5
+2026-12-07,GE,Factory Orders MoM,8:00,Oct,1.0%,4.4%
+2026-12-07,EC,Sentix Investor Confidence,10:30,Dec,2.5,2.4
+2026-12-07,EC,GDP SA QoQ,11:00,3Q T,0.4%,0.4%
+2026-12-07,EC,Employment QoQ,11:00,3Q F,     --,0.0%
+2026-12-08,JN,Household Spending YoY,0:30,Oct,-2.3%,-6.8%
+2026-12-08,JN,GDP SA QoQ,0:50,3Q F,0.0%,0.0%
+2026-12-08,JN,BoP Current Account Adjusted,0:50,Oct,¥2310.6b,¥1817.7b
+2026-12-08,GE,Industrial Production SA MoM,8:00,Oct,-0.5%,0.7%
+2026-12-08,FR,Trade Balance,8:45,Oct,     --,-7314m
+2026-12-08,US,NFIB Small Business Optimism,12:00,Nov,98.4,97.8
+2026-12-08,US,Trade Balance,14:30,Oct,-$119.0b,-$105.0b
+2026-12-08,US,STEO Current Yr Crude Forecast,18:00,Dec,     --,13.9
+2026-12-08,CH,Trade Balance,     --,Nov,$117.40b,$105.28b
+2026-12-09,CH,PPI YoY,2:30,Nov,5.2%,5.7%
+2026-12-09,CH,CPI YoY,2:30,Nov,0.6%,0.7%
+2026-12-09,JN,Machine Tool Orders YoY,7:00,Nov P,     --,42.5%
+2026-12-09,GE,Trade Balance SA,8:00,Oct,15.6b,15.6b
+2026-12-09,CA,Bank of Canada Rate Decision,15:45,     --,2.75%,2.50%
+2026-12-09,US,Existing Home Sales MoM,16:00,Nov,-2.0%,-5.5%
+2026-12-09,US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,3288k
+2026-12-09,US,FOMC Rate Decision (Upper Bound),20:00,     --,4.25%,4.00%
+2026-12-10,JN,PPI YoY,0:50,Nov,7.2%,7.1%
+2026-12-10,UK,RICS House Price Balance,1:01,Nov,-35.0%,-36.0%
+2026-12-10,GE,CPI EU Harmonized YoY,8:00,Nov F,2.7%,2.7%
+2026-12-10,US,CPI YoY,14:30,Nov,3.7%,     --
+2026-12-10,US,Core CPI YoY,14:30,Nov,2.9%,     --
+2026-12-10,US,Initial Jobless Claims,14:30,     --,193k,181k
+2026-12-11,UK,Monthly GDP (MoM),8:00,Oct,0.1%,0.2%
+2026-12-11,UK,Industrial Production MoM,8:00,Oct,-0.1%,0.3%
+2026-12-11,UK,Trade Balance GBP/Mn,8:00,Oct,     --,-£5134m
+2026-12-11,FR,Wages QoQ,8:45,3Q F,     --,0.2%
+2026-12-11,FR,CPI EU Harmonized YoY,8:45,Nov F,3.2%,3.2%
+2026-12-11,US,Baker Hughes U.S. Rotary Oil Rigs,19:00,11-Dec,     --,     --
+2026-12-14,JN,Tankan Large Mfg Index,0:50,4Q,24.0,24.0
+2026-12-14,JN,Industrial Production MoM,5:30,Oct F,     --,-1.6%
+2026-12-15,CH,New Home Prices MoM,2:30,Nov,     --,-0.2%
+2026-12-15,CH,Used Home Prices MoM,2:30,Nov,     --,-0.2%
+2026-12-15,CH,Retail Sales YoY,3:00,Nov,0.9%,0.4%
+2026-12-15,CH,Industrial Production YoY,3:00,Nov,5.2%,4.8%
+2026-12-15,CH,Surveyed Jobless Rate,3:00,Nov,5.1%,5.1%
+2026-12-15,UK,Weekly Earnings ex Bonus 3M/YoY,8:00,Oct,     --,3.5%
+2026-12-15,UK,Private Earnings ex Bonus 3M/YoY,8:00,Oct,     --,3.1%
+2026-12-15,UK,Employment Change 3M/3M,8:00,Oct,     --,155k
+2026-12-15,UK,Payrolled Employees Monthly Change,8:00,Nov,     --,-34k
+2026-12-15,GE,ZEW Survey Expectations,11:00,Dec,     --,35.6
+2026-12-15,EC,Industrial Production SA MoM,11:00,Oct,     --,0.2%
+2026-12-15,US,Empire Manufacturing,14:30,Dec,     --,7.8
+2026-12-15,US,PPI Final Demand YoY,14:30,Nov,     --,6.5%
+2026-12-15,US,Net Long-term TIC Flows,22:00,Oct,     --,$155.3b
+2026-12-16,JN,Trade Balance Adjusted,0:50,Nov,     --,-¥767.2b
+2026-12-16,JN,Core Machine Orders MoM,0:50,Oct,     --,-0.3%
+2026-12-16,JN,S&P Global Japan PMI Composite,1:30,Dec P,     --,51.7
+2026-12-16,JN,S&P Global Japan PMI Mfg,1:30,Dec P,     --,53.6
+2026-12-16,JN,S&P Global Japan PMI Services,1:30,Dec P,     --,50.9
+2026-12-16,UK,CPI YoY,8:00,Nov,     --,3.6%
+2026-12-16,FR,S&P Global France Composite PMI,9:15,Dec P,     --,47.1
+2026-12-16,GE,S&P Global Germany Composite PMI,9:30,Dec P,     --,55.9
+2026-12-16,EC,S&P Global Eurozone Manufacturing PMI,10:00,     --,     --,53.0
+2026-12-16,EC,S&P Global Eurozone Services PMI,10:00,Dec P,     --,51.4
+2026-12-16,EC,S&P Global Eurozone Composite PMI,10:00,Dec P,     --,51.9
+2026-12-16,IT,CPI EU Harmonized YoY,10:00,Nov F,     --,5.6%
+2026-12-16,UK,House Price Index YoY,10:30,Oct,     --,1.2%
+2026-12-16,UK,S&P Global UK Manufacturing PMI,10:30,Dec P,     --,53.0
+2026-12-16,UK,S&P Global UK Services PMI,10:30,Dec P,     --,53.3
+2026-12-16,UK,S&P Global UK Composite PMI,10:30,Dec P,     --,53.4
+2026-12-16,EC,Trade Balance SA,11:00,Oct,     --,-8.7b
+2026-12-16,US,Retail Sales Control Group,14:30,Nov,     --,0.6%
+2026-12-16,US,Industrial Production MoM,15:15,Nov,     --,-0.4%
+2026-12-16,US,S&P Global US Manufacturing PMI,15:45,Dec P,     --,53.8
+2026-12-16,US,S&P Global US Services PMI,15:45,Dec P,     --,53.8
+2026-12-16,US,S&P Global US Composite PMI,15:45,Dec P,     --,53.7
+2026-12-16,US,Business Inventories,16:00,Oct,     --,0.5%
+2026-12-16,US,NAHB Housing Market Index,16:00,Dec,     --,25.0
+2026-12-16,US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,     --
+2026-12-17,FR,Business Confidence,8:45,Dec,     --,95.0
+2026-12-17,GE,IFO Business Climate,10:00,Dec,     --,90.6
+2026-12-17,EC,CPI YoY,11:00,Nov F,     --,3.7%
+2026-12-17,UK,Bank of England Bank Rate,13:00,     --,     --,4.0%
+2026-12-17,EC,ECB Deposit Facility Rate,14:15,     --,     --,2.5%
+2026-12-17,US,Philadelphia Fed Business Outlook,14:30,Dec,     --,6.3
+2026-12-17,US,Import Price Index YoY,14:30,Nov,     --,     --
+2026-12-17,US,Import Price Index MoM,14:30,Nov,     --,1.1%
+2026-12-17,US,Housing Starts MoM,14:30,Nov,     --,9.9%
+2026-12-17,US,Building Permits MoM,14:30,Nov P,     --,-7.2%
+2026-12-17,US,Initial Jobless Claims,14:30,     --,     --,     --
+2026-12-17,US,Pending Home Sales MoM,16:00,Nov,     --,-4.7%
+2026-12-17,US,Kansas City Fed Manf. Activity,17:00,Dec,     --,18.0
+2026-12-18,JN,Natl CPI YoY,0:30,Nov,     --,2.3%
+2026-12-18,UK,GfK Consumer Confidence,1:01,Dec,     --,-22.0
+2026-12-18,GE,PPI YoY,8:00,Nov,     --,8.1%
+2026-12-18,GE,GfK Consumer Confidence,8:00,Jan,     --,-30.2
+2026-12-18,UK,Retail Sales Inc Auto Fuel MoM,8:00,Nov,     --,0.7%
+2026-12-18,EC,ECB Current Account SA,10:00,Oct,     --,12.5b
+2026-12-18,EC,Construction Output MoM,11:00,Oct,     --,0.1%
+2026-12-18,US,Current Account Balance,14:30,3Q,     --,-$246.0b
+2026-12-18,US,Leading Index,16:00,Nov,     --,-0.3%
+2026-12-18,US,U. of Mich. Sentiment,16:00,Dec F,     --,     --
+2026-12-18,US,Baker Hughes U.S. Rotary Oil Rigs,19:00,     --,     --,     --
+2026-12-18,JN,BOJ Target Rate,     --,     --,     --,1.25%
