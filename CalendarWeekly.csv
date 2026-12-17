@@ -1,30 +1,4 @@
 ﻿Country,Main indicators & events,Time,Period,Consensus,T-1
-16 December 2026,--,--,--,--,--
-JN,Trade Balance Adjusted,0:50,Nov,-¥602.1b,-¥480.7b
-JN,Core Machine Orders MoM,0:50,Oct,1.3%,-0.3%
-JN,Japan PMI Services,1:30,Dec P,     --,     --
-JN,Japan PMI Composite,1:30,Dec P,     --,     --
-JN,Japan PMI Mfg,1:30,Dec P,     --,     --
-UK,CPI YoY,8:00,Nov,3.7%,3.6%
-FR,France Composite PMI,9:15,Dec P,47.7,     --
-GE,Germany Composite PMI,9:30,Dec P,55.4,     --
-EC,Eurozone Composite PMI,10:00,Dec P,52.0,     --
-EC,Eurozone Manuf. PMI,10:00,Dec P,52.9,     --
-EC,Eurozone Services PMI,10:00,Dec P,51.5,     --
-IT,CPI EU Harmonized YoY,10:00,Nov F,5.6%,5.6%
-UK,UK Composite PMI,10:30,Dec P,52.7,     --
-UK,UK Manufacturing PMI,10:30,Dec P,52.8,     --
-UK,UK Services PMI,10:30,Dec P,52.9,     --
-EC,Trade Balance SA,11:00,Oct,     --,-€10.9b
-US,Retail Sales Control Group,14:30,Nov,0.4%,0.4%
-US,Industrial Production MoM,15:15,Nov,0.1%,-0.4%
-US,US Services PMI,15:45,Dec P,54.4,     --
-US,US Composite PMI,15:45,Dec P,     --,     --
-US,US Manufacturing PMI,15:45,Dec P,54.0,     --
-US,Business Inventories,16:00,Oct,0.7%,0.5%
-US,Retail Inventories MoM,16:00,Oct,     --,0.7%
-US,NAHB Housing Market Index,16:00,Dec,25.0,25.0
-US,DOE U.S. Crude Oil Inventories,16:30,     --,800k,2360k
 17 December 2026,--,--,--,--,--
 EC,"European Council, Brussels (17-18 Dec)",     --,     --,     --,     --
 US,Micron quarterly results,     --,     --,EPS $38.50,EPS $33.42
@@ -32,13 +6,13 @@ FR,Business Confidence,8:45,Dec,104,104
 GE,IFO Business Climate,10:00,Dec,90.7,90.6
 EC,CPI YoY,11:00,Nov F,3.7%,4.0%
 UK,Bank of England Bank Rate,13:00,Dec,4.25%,4.0%
-EC,ECB Deposit Facility Rate,14:15,Dec,2.75%,     --
+EC,ECB Deposit Facility Rate,14:15,Dec,2.75%,2.5%
 US,Import Price Index MoM,14:30,Nov,-0.4%,1.1%
-US,Import Price Index YoY,14:30,Nov,     --,     --
-US,Housing Starts MoM,14:30,Nov,     --,9.9%
+US,Import Price Index YoY,14:30,Nov,     --,8.03%
+US,Housing Starts MoM,14:30,Nov,     --,7.1%
 US,Building Permits MoM,14:30,Nov P,     --,-7.4%
 US,Philadelphia Fed Business Outlook,14:30,Dec,12.0,6.3
-US,Initial Jobless Claims,14:30,     --,195k,193k
+US,Initial Jobless Claims,14:30,     --,195k,195k
 US,Pending Home Sales MoM,16:00,Nov,-0.1%,-4.7%
 US,Kansas City Fed Manf. Activity,17:00,Dec,     --,23.0
 18 December 2026,--,--,--,--,--
@@ -72,11 +46,11 @@ US,Core PCE Price Index YoY,14:30,Nov,3.3%,3.3%
 US,GDP Annualized QoQ,14:30,3Q F,4.3%,2.2%
 US,Cap Goods Orders Nondef Ex Air,14:30,Nov,     --,1.2%
 US,New Home Sales MoM,16:00,Nov,     --,14.2%
-US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,     --
+US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,-2074k
 US,Baker Hughes U.S. Rotary Oil Rigs,20:00,     --,     --,     --
 24 December 2026,--,--,--,--,--
 JN,Leading Index CI,6:00,Oct F,     --,-1.5
-US,Initial Jobless Claims,14:30,     --,     --,     --
+US,Initial Jobless Claims,14:30,     --,     --,181k
 25 December 2026,--,--,--,--,--
 JN,Tokyo CPI YoY,0:30,Dec,     --,2.8%
 JN,Jobless Rate,0:30,Nov,     --,2.4%
@@ -110,7 +84,6 @@ EC,Eurozone Manuf. PMI,10:00,Dec F,     --,     --
 EC,Sentix Investor Confidence,10:30,Jan,     --,0.7
 UK,UK Manufacturing PMI,10:30,Dec F,     --,     --
 US,US Manufacturing PMI,15:45,Dec F,     --,     --
-US,ISM Manufacturing,16:00,Dec,     --,55.4
 US,Construction Spending MoM,16:00,Nov,     --,1.7%
 05 January 2027,--,--,--,--,--
 FR,CPI EU Harmonized YoY,8:45,Dec P,     --,3.2%
@@ -118,6 +91,7 @@ GE,Unemployment Change (000's),9:55,Dec,     --,9k
 UK,Mortgage Approvals,10:30,Nov,     --,54.4k
 GE,CPI EU Harmonized YoY,14:00,Dec P,     --,2.7%
 US,JOLTS Job Openings,16:00,Nov,     --,7739k
+US,ISM Manufacturing,16:00,Dec,     --,55.4
 06 January 2027,--,--,--,--,--
 JN,Japan PMI Composite,1:30,Dec F,     --,     --
 JN,Japan PMI Services,1:30,Dec F,     --,     --
@@ -134,7 +108,6 @@ EC,CPI Estimate YoY,11:00,Dec P,     --,3.7%
 US,ADP Employment Change,14:15,Dec,     --,76k
 US,US Services PMI,15:45,Dec F,     --,     --
 US,US Composite PMI,15:45,Dec F,     --,     --
-US,ISM Services Index,16:00,Dec,     --,55.8
 US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,     --
 07 January 2027,--,--,--,--,--
 CH,Trade Balance,4:00,Dec,     --,$117.5b
@@ -149,6 +122,7 @@ US,Challenger Job Cuts YoY,11:30,Dec,     --,75.32%
 US,Initial Jobless Claims,14:30,     --,     --,     --
 US,Advance Goods Trade Balance,14:30,Nov,     --,-$149.7b
 US,Trade Balance,14:30,Nov,     --,-$120.3b
+US,ISM Services Index,16:00,Dec,     --,55.8
 08 January 2027,--,--,--,--,--
 JN,Household Spending YoY,0:30,Nov,     --,-1.4%
 JN,Leading Index CI,6:00,Nov P,     --,0.4
@@ -173,8 +147,13 @@ JN,Trade Balance Adjusted,0:50,Nov,     --,-¥896.4b
 US,NFIB Small Business Optimism,12:00,Dec,     --,95.2
 US,Existing Home Sales MoM,16:00,Dec,     --,-6.2%
 13 January 2027,--,--,--,--,--
-US,Import Price Index MoM,14:30,Dec,     --,     --
-US,Import Price Index YoY,14:30,Dec,     --,     --
+US,Import Price Index MoM,14:30,Dec,     --,0.8%
+US,Import Price Index YoY,14:30,Dec,     --,9.7%
 US,Core CPI YoY,14:30,Dec,     --,2.9%
 US,CPI YoY,14:30,Dec,     --,3.7%
 US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,     --
+14 January 2027,--,--,--,--,--
+JN,PPI YoY,0:50,Dec,     --,7.7%
+EC,Industrial Production SA MoM,11:00,Nov,     --,0.2%
+US,Initial Jobless Claims,14:30,     --,     --,     --
+US,PPI Final Demand YoY,14:30,Dec,     --,5.7%
