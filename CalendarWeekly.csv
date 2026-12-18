@@ -1,26 +1,11 @@
 ﻿Country,Main indicators & events,Time,Period,Consensus,T-1
-17 December 2026,--,--,--,--,--
-EC,"European Council, Brussels (17-18 Dec)",     --,     --,     --,     --
-US,Micron quarterly results,     --,     --,EPS $38.50,EPS $33.42
-FR,Business Confidence,8:45,Dec,104,104
-GE,IFO Business Climate,10:00,Dec,90.7,90.6
-EC,CPI YoY,11:00,Nov F,3.7%,4.0%
-UK,Bank of England Bank Rate,13:00,Dec,4.25%,4.0%
-EC,ECB Deposit Facility Rate,14:15,Dec,2.75%,2.5%
-US,Import Price Index MoM,14:30,Nov,-0.4%,1.1%
-US,Import Price Index YoY,14:30,Nov,     --,8.03%
-US,Housing Starts MoM,14:30,Nov,     --,7.1%
-US,Building Permits MoM,14:30,Nov P,     --,-7.4%
-US,Philadelphia Fed Business Outlook,14:30,Dec,12.0,6.3
-US,Initial Jobless Claims,14:30,     --,195k,195k
-US,Pending Home Sales MoM,16:00,Nov,-0.1%,-4.7%
-US,Kansas City Fed Manf. Activity,17:00,Dec,     --,23.0
 18 December 2026,--,--,--,--,--
+EC,"European Council, Brussels (17-18 Dec)",     --,     --,     --,     --
 JN,Natl CPI YoY,0:30,Nov,     --,2.3%
-JN,BOJ Target Rate,3:30,     --,1.5%,     --
+JN,BOJ Target Rate,3:30,     --,1.5%,1.25%
 GE,PPI YoY,8:00,Nov,8.0%,8.1%
-GE,GfK Consumer Confidence,8:00,Jan,-29.6,-30.2
-UK,Retail Sales Inc Auto Fuel MoM,8:00,Nov,-0.2%,0.7%
+GE,GfK Consumer Confidence,8:00,Jan,-29.6,-30.1
+UK,Retail Sales Inc Auto Fuel MoM,8:00,Nov,-0.2%,0.6%
 EC,ECB Current Account SA,10:00,Oct,     --,€27.5b
 EC,Construction Output MoM,11:00,Nov,     --,     --
 UK,CBI Trends Total Orders,12:00,Dec,     --,-12.0
@@ -53,8 +38,8 @@ JN,Leading Index CI,6:00,Oct F,     --,-1.5
 US,Initial Jobless Claims,14:30,     --,     --,181k
 25 December 2026,--,--,--,--,--
 JN,Tokyo CPI YoY,0:30,Dec,     --,2.8%
-JN,Jobless Rate,0:30,Nov,     --,2.4%
-JN,Housing Starts YoY,6:00,Nov,     --,-10.0%
+JN,Jobless Rate,0:30,Nov,2.4%,2.4%
+JN,Housing Starts YoY,6:00,Nov,0.4%,-10.0%
 27 December 2026,--,--,--,--,--
 CH,Industrial Profits YTD YoY,2:30,Nov,     --,16.0%
 28 December 2026,--,--,--,--,--
@@ -157,3 +142,20 @@ JN,PPI YoY,0:50,Dec,     --,7.7%
 EC,Industrial Production SA MoM,11:00,Nov,     --,0.2%
 US,Initial Jobless Claims,14:30,     --,     --,     --
 US,PPI Final Demand YoY,14:30,Dec,     --,5.7%
+15 January 2027,--,--,--,--,--
+CH,New Home Prices MoM,2:30,Dec,     --,-0.1%
+CH,Industrial Production YoY,3:00,Dec,     --,4.6%
+CH,Retail Sales YoY,3:00,Dec,     --,0.5%
+CH,Surveyed Jobless Rate,3:00,Dec,     --,5.1%
+UK,Monthly GDP (MoM),8:00,Nov,     --,0.0%
+UK,Industrial Production MoM,8:00,Nov,     --,0.3%
+UK,Trade Balance GBP/Mn,8:00,Nov,     --,-£5427m
+FR,CPI EU Harmonized YoY,8:45,Dec F,     --,3.1%
+IT,CPI EU Harmonized YoY,10:00,Dec F,     --,5.6%
+EC,Trade Balance SA,11:00,Nov,     --,-€18.3b
+UK,CBI Trends Total Orders,12:00,Jan,     --,     --
+US,Empire Manufacturing,14:30,Jan,     --,15.9
+US,Retail Sales Control Group,14:30,Dec,     --,0.7%
+US,Industrial Production MoM,15:15,Dec,     --,-0.1%
+US,Business Inventories,16:00,Nov,     --,0.7%
+US,Retail Inventories MoM,16:00,Nov,     --,0.6%
