@@ -50,7 +50,7 @@ CH,Manufacturing PMI,2:30,Dec,49.5,49.4
 US,Initial Jobless Claims,14:30,     --,     --,     --
 04 January 2027,--,--,--,--,--
 JN,Japan PMI Mfg,1:30,Dec F,     --,     --
-CH,RatingDog China PMI Mfg,2:45,Dec,51.0,     --
+CH,RatingDog China PMI Mfg,2:45,Dec,51.3,     --
 EC,Eurozone Manuf. PMI,10:00,Dec F,52.1,     --
 EC,Sentix Investor Confidence,10:30,Jan,     --,0.7
 UK,UK Manufacturing PMI,10:30,Dec F,51.5,     --
@@ -150,5 +150,5 @@ SZ,"World Economic Forum, Davos (18-22 Jan)",     --,     --,     --,     --
 JN,Core Machine Orders MoM,0:50,Nov,     --,0.5%
 CH,GDP YoY,3:00,4Q,     --,4.5%
 JN,Industrial Production MoM,5:30,Nov F,     --,-1.4%
-UK,CBI Total Dist. Reported Sales,12:00,Jan,     --,     --
+UK,CBI Total Dist. Reported Sales,12:00,Jan,     --,-16.0
 US,Chicago Fed Nat Activity Index,14:30,Dec,     --,     --
