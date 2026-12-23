@@ -1,9 +1,4 @@
 ﻿Country,Main indicators & events,Time,Period,Consensus,T-1
-22 December 2026,--,--,--,--,--
-UK,GDP QoQ,8:00,3Q F,0.7%,0.5%
-UK,Public Sector Net Borrowing,8:00,Nov,£10.2b,£16.4b
-US,Conf. Board Consumer Confidence,16:00,Dec,102,103.3
-US,Richmond Fed Manufact. Index,16:00,Dec,     --,3.0
 23 December 2026,--,--,--,--,--
 GE,Import Price Index YoY,8:00,Nov,11.6%,12.2%
 US,Building Permits MoM,14:00,Nov F,     --,-7.2%
@@ -13,7 +8,7 @@ US,GDP Annualized QoQ,14:30,3Q F,4.3%,2.2%
 US,Cap Goods Orders Nondef Ex Air,14:30,Nov,0.7%,1.2%
 US,Initial Jobless Claims,14:30,     --,190k,181k
 US,New Home Sales MoM,16:00,Nov,     --,14.2%
-US,DOE U.S. Crude Oil Inventories,16:30,     --,-260k,-2074k
+US,DOE U.S. Crude Oil Inventories,16:30,     --,-1000k,-2074k
 US,Baker Hughes U.S. Rotary Oil Rigs,20:00,     --,     --,476
 24 December 2026,--,--,--,--,--
 JN,Leading Index CI,6:00,Oct F,     --,-1.5
@@ -112,8 +107,6 @@ JN,Trade Balance Adjusted,0:50,Nov,     --,-¥896.4b
 US,NFIB Small Business Optimism,12:00,Dec,     --,95.2
 US,Existing Home Sales MoM,16:00,Dec,     --,-6.2%
 13 January 2027,--,--,--,--,--
-US,Import Price Index MoM,14:30,Dec,     --,0.8%
-US,Import Price Index YoY,14:30,Dec,     --,9.7%
 US,Core CPI YoY,14:30,Dec,     --,2.9%
 US,CPI YoY,14:30,Dec,     --,3.7%
 US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,     --
@@ -136,6 +129,8 @@ EC,Trade Balance SA,11:00,Nov,     --,-€18.3b
 UK,CBI Trends Total Orders,12:00,Jan,     --,-15.0
 US,Empire Manufacturing,14:30,Jan,     --,15.9
 US,Retail Sales Control Group,14:30,Dec,     --,0.7%
+US,Import Price Index MoM,14:30,Dec,     --,0.8%
+US,Import Price Index YoY,14:30,Dec,     --,9.7%
 US,Industrial Production MoM,15:15,Dec,     --,-0.1%
 US,Business Inventories,16:00,Nov,     --,0.7%
 US,Retail Inventories MoM,16:00,Nov,     --,0.6%
@@ -145,7 +140,6 @@ JN,Core Machine Orders MoM,0:50,Nov,     --,0.5%
 CH,GDP YoY,3:00,4Q,     --,4.5%
 JN,Industrial Production MoM,5:30,Nov F,     --,-1.4%
 UK,CBI Total Dist. Reported Sales,12:00,Jan,     --,-16.0
-US,Chicago Fed Nat Activity Index,14:30,Dec,     --,-0.15
 19 January 2027,--,--,--,--,--
 UK,Weekly Earnings ex Bonus 3M/YoY,8:00,Nov,     --,3.4%
 UK,Employment Change 3M/3M,8:00,Nov,     --,114k
@@ -156,3 +150,11 @@ GE,ZEW Survey Expectations,11:00,Jan,     --,24.0
 US,NAHB Housing Market Index,16:00,Jan,     --,24.0
 US,Pending Home Sales MoM,16:00,Dec,     --,-0.6%
 US,Net Long-term TIC Flows,22:00,Nov,     --,-$13.7b
+20 January 2027,--,--,--,--,--
+CH,5-Year Loan Prime Rate,2:00,Jan,     --,3.5%
+CH,1-Year Loan Prime Rate,2:00,Jan,     --,3.0%
+GE,PPI YoY,8:00,Dec,     --,8.5%
+UK,CPI YoY,8:00,Dec,     --,3.6%
+EC,Construction Output MoM,11:00,Nov,     --,-0.39%
+US,Housing Starts MoM,14:30,Dec,     --,-7.1%
+US,Building Permits MoM,14:30,Dec P,     --,-8.2%
