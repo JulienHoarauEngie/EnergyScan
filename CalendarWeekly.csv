@@ -1,6 +1,4 @@
 ﻿Country,Main indicators & events,Time,Period,Consensus,T-1
-24 December 2026,--,--,--,--,--
-JN,Leading Index CI,6:00,Oct F,     --,-1.2
 25 December 2026,--,--,--,--,--
 JN,Tokyo CPI YoY,0:30,Dec,     --,2.8%
 JN,Jobless Rate,0:30,Nov,2.4%,2.4%
@@ -9,7 +7,7 @@ JN,Housing Starts YoY,6:00,Nov,0.4%,-10.0%
 CH,Industrial Profits YTD YoY,2:30,Nov,     --,16.0%
 28 December 2026,--,--,--,--,--
 JN,Industrial Production MoM,0:50,Nov P,     --,-1.6%
-UK,Nationwide House Px NSA YoY,8:00,Dec,     --,0.0%
+UK,Nationwide House Px NSA YoY,8:00,Dec,0.2%,0.0%
 US,Retail Inventories MoM,14:30,Nov,     --,0.6%
 US,Advance Goods Trade Balance,14:30,Nov,-$148.0b,-$149.5b
 US,Dallas Fed Manf. Activity,16:30,Dec,     --,6.8
@@ -19,7 +17,7 @@ US,S&P Cotality CS 20-City YoY NSA,15:00,Oct,2.4%,2.6%
 30 December 2026,--,--,--,--,--
 EC,M3 Money Supply YoY,10:00,Nov,     --,17764067%
 IT,CPI EU Harmonized YoY,11:00,Dec P,5.5%,5.6%
-US,MNI Chicago PMI,15:45,Dec,56.0,57.4
+US,MNI Chicago PMI,15:45,Dec,55.9,57.4
 US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,828k
 US,Baker Hughes U.S. Rotary Oil Rigs,20:00,     --,     --,477
 31 December 2026,--,--,--,--,--
@@ -38,7 +36,7 @@ US,Construction Spending MoM,16:00,Nov,0.5%,1.7%
 FR,CPI EU Harmonized YoY,8:45,Dec P,3.2%,3.2%
 GE,Unemployment Change (000's),9:55,Dec,6k,9k
 UK,Mortgage Approvals,10:30,Nov,54k,54.4k
-GE,CPI EU Harmonized YoY,14:00,Dec P,2.85%,2.7%
+GE,CPI EU Harmonized YoY,14:00,Dec P,2.9%,2.7%
 US,JOLTS Job Openings,16:00,Nov,7750k,7739k
 US,ISM Manufacturing,16:00,Dec,55.0,55.4
 06 January 2027,--,--,--,--,--
@@ -53,15 +51,15 @@ EC,Eurozone Composite PMI,10:00,Dec F,51.3,     --
 EC,Eurozone Services PMI,10:00,Dec F,50.9,     --
 UK,UK Composite PMI,10:30,Dec F,50.5,     --
 UK,UK Services PMI,10:30,Dec F,50.5,     --
-EC,CPI Estimate YoY,11:00,Dec P,3.6%,3.7%
-US,ADP Employment Change,14:15,Dec,39k,76k
+EC,CPI Estimate YoY,11:00,Dec P,3.7%,3.7%
+US,ADP Employment Change,14:15,Dec,40k,76k
 US,US Services PMI,15:45,Dec F,     --,     --
 US,US Composite PMI,15:45,Dec F,     --,     --
 US,DOE U.S. Crude Oil Inventories,16:30,     --,     --,     --
 07 January 2027,--,--,--,--,--
 CH,Trade Balance,4:00,Dec,     --,$117.5b
 GE,Retail Sales MoM,8:00,Nov,0.4%,0.5%
-FR,Consumer Confidence,8:45,Dec,     --,82.0
+FR,Consumer Confidence,8:45,Dec,82.0,82.0
 EC,ECB 1 Year CPI Expectations,11:00,Dec,     --,30.0%
 EC,Consumer Confidence,11:00,Dec F,     --,-16.9
 EC,Economic Confidence,11:00,Dec,96.0,95.8
@@ -70,18 +68,18 @@ EC,Unemployment Rate,11:00,Nov,6.6%,6.6%
 US,Challenger Job Cuts YoY,11:30,Dec,     --,75.32%
 US,Initial Jobless Claims,14:30,     --,     --,     --
 US,Advance Goods Trade Balance,14:30,Nov,     --,-$149.7b
-US,Trade Balance,14:30,Nov,-$118.8b,-$120.3b
-US,ISM Services Index,16:00,Dec,55.2,55.8
+US,Trade Balance,14:30,Nov,-$118.4b,-$120.3b
+US,ISM Services Index,16:00,Dec,55.3,55.8
 08 January 2027,--,--,--,--,--
 JN,Household Spending YoY,0:30,Nov,     --,-1.4%
 JN,Leading Index CI,6:00,Nov P,     --,0.4
 GE,Trade Balance SA,8:00,Nov,     --,€11.9b
 GE,Factory Orders MoM,8:00,Nov,2.0%,-3.1%
-FR,Industrial Production MoM,8:45,Nov,-0.4%,1.7%
+FR,Industrial Production MoM,8:45,Nov,-0.2%,1.7%
 EC,Retail Sales MoM,11:00,Nov,0.2%,0.4%
 US,Average Hourly Earnings YoY,14:30,Dec,3.1%,3.0%
 US,Change in Nonfarm Payrolls,14:30,Dec,70k,-6k
-US,U. of Mich. Sentiment,16:00,Jan P,56.5,55.7
+US,U. of Mich. Sentiment,16:00,Jan P,55.8,55.7
 US,Baker Hughes U.S. Rotary Oil Rigs,20:00,     --,     --,     --
 09 January 2027,--,--,--,--,--
 CH,CPI YoY,2:30,Dec,     --,0.6%
@@ -154,3 +152,24 @@ US,Philadelphia Fed Business Outlook,14:30,Jan,     --,2.3
 EC,Consumer Confidence,16:00,Jan P,     --,-16.1
 US,Leading Index,16:00,Dec,     --,-0.5%
 US,DOE U.S. Crude Oil Inventories,18:00,     --,     --,     --
+22 January 2027,--,--,--,--,--
+JN,Natl CPI YoY,0:30,Dec,     --,2.5%
+JN,Japan PMI Services,1:30,Jan P,     --,     --
+JN,Japan PMI Composite,1:30,Jan P,     --,     --
+JN,Japan PMI Mfg,1:30,Jan P,     --,     --
+JN,BOJ Target Rate,3:30,     --,     --,     --
+UK,Retail Sales Inc Auto Fuel MoM,8:00,Dec,     --,0.3%
+UK,Public Sector Net Borrowing,8:00,Dec,     --,£8.7b
+FR,Business Confidence,8:45,Jan,     --,105
+FR,France Composite PMI,9:15,Jan P,     --,     --
+GE,Germany Composite PMI,9:30,Jan P,     --,     --
+EC,Eurozone Composite PMI,10:00,Jan P,     --,     --
+EC,Eurozone Manuf. PMI,10:00,Jan P,     --,     --
+EC,Eurozone Services PMI,10:00,Jan P,     --,     --
+UK,UK Composite PMI,10:30,Jan P,     --,     --
+UK,UK Manufacturing PMI,10:30,Jan P,     --,     --
+UK,UK Services PMI,10:30,Jan P,     --,     --
+US,US Manufacturing PMI,15:45,Jan P,     --,     --
+US,US Services PMI,15:45,Jan P,     --,     --
+US,US Composite PMI,15:45,Jan P,     --,     --
+US,U. of Mich. Sentiment,16:00,Jan F,     --,56.4
