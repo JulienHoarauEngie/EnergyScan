@@ -6,7 +6,7 @@ JN,Housing Starts YoY,6:00,Nov,0.4%,-10.0%
 27 December 2026,--,--,--,--,--
 CH,Industrial Profits YTD YoY,2:30,Nov,     --,16.0%
 28 December 2026,--,--,--,--,--
-JN,Industrial Production MoM,0:50,Nov P,     --,-1.6%
+JN,Industrial Production MoM,0:50,Nov P,1.2%,-1.6%
 UK,Nationwide House Px NSA YoY,8:00,Dec,0.2%,0.0%
 US,Retail Inventories MoM,14:30,Nov,     --,0.6%
 US,Advance Goods Trade Balance,14:30,Nov,-$148.0b,-$149.5b
@@ -71,7 +71,7 @@ US,Advance Goods Trade Balance,14:30,Nov,     --,-$149.7b
 US,Trade Balance,14:30,Nov,-$118.4b,-$120.3b
 US,ISM Services Index,16:00,Dec,55.3,55.8
 08 January 2027,--,--,--,--,--
-JN,Household Spending YoY,0:30,Nov,     --,-1.4%
+JN,Household Spending YoY,0:30,Nov,-5.8%,-1.4%
 JN,Leading Index CI,6:00,Nov P,     --,0.4
 GE,Trade Balance SA,8:00,Nov,     --,€11.9b
 GE,Factory Orders MoM,8:00,Nov,2.0%,-3.1%
@@ -146,7 +146,7 @@ EC,Construction Output MoM,11:00,Nov,     --,-0.39%
 US,Housing Starts MoM,14:30,Dec,     --,-7.1%
 US,Building Permits MoM,14:30,Dec P,     --,-8.2%
 21 January 2027,--,--,--,--,--
-JN,Trade Balance Adjusted,0:50,Dec,     --,-¥1217.0b
+JN,Trade Balance Adjusted,0:50,Dec,     --,-¥1222.0b
 US,Initial Jobless Claims,14:30,     --,     --,     --
 US,Philadelphia Fed Business Outlook,14:30,Jan,     --,2.3
 EC,Consumer Confidence,16:00,Jan P,     --,-16.1
